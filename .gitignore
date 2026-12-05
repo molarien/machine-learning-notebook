@@ -1,5 +1,9 @@
-
+en_iyi_model/
+*.safetensors
+*.bin
+*.pt
 .ipynb_checkpoints/
+.cache/
 
 
 __pycache__/
@@ -12,7 +16,7 @@ venv/
 
 .env
 
-
+.vscode/
 .DS_Store
 Thumbs.db
 desktop.ini
